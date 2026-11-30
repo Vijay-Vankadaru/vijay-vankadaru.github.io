@@ -9,9 +9,8 @@ venue: "CVPR '27"
 status: "Under review"
 authors: "<b>V. Vankadaru</b>, V. DuTell"
 codeurl: "https://github.com/vankadaruvijayberk/vlm-modality-arbitration"
-# When the arXiv link is live: delete the paperurl and paperlabel lines and add
-#   arxivurl: "https://arxiv.org/abs/XXXX.XXXXX"
-# The short link /believing-is-seeing/ follows whichever is set.
+arxivurl: "https://arxiv.org/abs/2611.36891"
+# The short link /believing-is-seeing/ opens paperurl.
 paperurl: "/files/papers/vankadaru-dutell-believing-is-seeing.pdf"
 paperlabel: "PDF (preprint)"
 ---

@@ -3,7 +3,7 @@ layout: null
 permalink: /believing-is-seeing/
 sitemap: false
 ---
-{% assign pub = site.publications | where_exp: "p", "p.url contains 'believing-is-seeing'" | first %}{% assign target = pub.arxivurl | default: pub.paperurl %}<!doctype html>
+{% assign pub = site.publications | where_exp: "p", "p.url contains 'believing-is-seeing'" | first %}{% assign target = pub.paperurl %}<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">

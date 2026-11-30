@@ -252,3 +252,5 @@ header .pub-links { margin-bottom: 1.4em; }
   .pub-meta .pub-sep { display: none; }
   .pub-meta .pub-venue { display: block; margin-top: 6px; }
 }
+.page__content p.papers-link { margin: 0.2em 0 1.6em; font-family: var(--mono); font-size: 12.24px !important; letter-spacing: 0.08em; text-transform: uppercase; }
+.papers-link a { color: var(--accent); border-bottom: 1px solid var(--rule); text-decoration: none; }
