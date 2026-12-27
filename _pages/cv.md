@@ -26,7 +26,7 @@ Coursework: NLP with Deep Learning, Computer Vision, Applied Machine Learning, C
 3. **V. Vankadaru**, V. DuTell. Believing Is Seeing: How Vision-Language Models Decide to Believe an Image. Under review at CVPR '27. [PDF](/believing-is-seeing/).
 4. E. S. Danthinne, **V. Vankadaru**, et al. Potential for Age-Based Bias in AI-Informed Neurosurgical Decision-Making: A Sociodemographic Subgroup Assessment Approach for Open-Source Glioma Molecular Subtype Classifiers. Under review. [Poster](/files/posters/danthinne-vankadaru-glioma-subgroup-poster.pdf).
 5. A. Ge, **V. Vankadaru**, X. Liu, et al. Benchmarking Somatic Mutation Representations for Cancer Typing and HRD Prediction. Under review.
-6. A. Matthews, **V. Vankadaru**, T. Roosta, P. Passban. Rethinking Medical LLM Hallucinations: A System-Level Survey. *Intelligence-Based Medicine*, accepted.
+6. A. Matthews, **V. Vankadaru**, T. Roosta, P. Passban. Rethinking Medical LLM Hallucinations: A System-Level Survey. *Intelligence-Based Medicine*, accepted. [Paper](https://doi.org/10.1016/j.ibmed.2026.100537).
 
 ## Research Experience
 

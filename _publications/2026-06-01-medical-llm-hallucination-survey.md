@@ -8,8 +8,8 @@ date: 2026-06-01
 venue: "Intelligence-Based Medicine"
 status: "Accepted"
 authors: "A. Matthews, <b>V. Vankadaru</b>, T. Roosta, P. Passban"
-paperurl: "https://osf.io/cw7zy/files/ngbdv"
-paperlabel: "Preprint"
+paperurl: "https://doi.org/10.1016/j.ibmed.2026.100537"
+paperlabel: "Paper"
 ---
 
 With Asha Matthews, [Prof. Tanya Roosta](https://www.ischool.berkeley.edu/people/tanya-roosta), and Peyman Passban. Accepted at *Intelligence-Based Medicine*.
@@ -28,6 +28,6 @@ The survey also pointed to a gap: little interpretability work had been done on 
   author  = {Matthews, Asha and Vankadaru, Vijay and Roosta, Tanya and Passban, Peyman},
   journal = {Intelligence-Based Medicine},
   year    = {2026},
-  note    = {Accepted}
+  doi     = {10.1016/j.ibmed.2026.100537}
 }
 ```
