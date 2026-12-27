@@ -10,14 +10,12 @@ redirect_from:
 
 <div class="hero">
   <p class="hero__lead">I study how language and vision-language models decide what information to trust, and whether that decision can be read and changed from their internals. I test this in medicine, on medical language models and clinical data.</p>
-  <p class="hero__links"><a class="pill" href="/files/Vijay_Vankadaru_CV.pdf">CV (PDF)</a> <a class="pill pill--ghost" href="/publications/">Publications</a> <a class="pill pill--ghost" href="https://scholar.google.com/citations?user=YPu-3Y0AAAAJ&hl=en">Google Scholar</a> <a class="pill pill--ghost" href="mailto:vankadaruvijay@berkeley.edu">Email</a></p>
+  <p class="hero__links"><a class="pill" href="/files/Vijay_Vankadaru_CV.pdf">CV (PDF)</a> <a class="pill pill--ghost" href="/pdfs/research.pdf">Research Proposal</a> <a class="pill pill--ghost" href="/publications/">Publications</a> <a class="pill pill--ghost" href="https://scholar.google.com/citations?user=YPu-3Y0AAAAJ&hl=en">Google Scholar</a> <a class="pill pill--ghost" href="mailto:vankadaruvijay@berkeley.edu">Email</a></p>
 </div>
 
 I am a master's student in data science at UC Berkeley (GPA 4.0). At Berkeley I work with [Dr. Vasha DuTell](https://www.ischool.berkeley.edu/people/vasha-dutell) on vision-language models and with [Prof. Tanya Roosta](https://www.ischool.berkeley.edu/people/tanya-roosta) on medical language models. I am also a Machine Learning Research Fellow at the [UCSF M2AI Lab](/research/3-glioma-subgroup-fairness/) and at [The Tensor Lab](/research/4-somatic-mutation-representations/) at the University of Maryland School of Medicine (UMSOM), and a machine learning engineer at DASION.
 
 I am applying to PhD programs for Fall 2027.
-
-<p class="papers-link"><a href="/pdfs/research.pdf">Research Proposal</a></p>
 
 ## Selected papers
 
