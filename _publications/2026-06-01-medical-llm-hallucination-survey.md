@@ -12,7 +12,7 @@ paperurl: "https://doi.org/10.1016/j.ibmed.2026.100537"
 paperlabel: "Paper"
 ---
 
-With Asha Matthews, [Prof. Tanya Roosta](https://www.ischool.berkeley.edu/people/tanya-roosta), and Peyman Passban. Published in *Intelligence-Based Medicine*.
+With Asha Matthews, [Dr. Tanya Roosta](https://tanyaroosta.github.io/), and Peyman Passban. Published in *Intelligence-Based Medicine*.
 
 Most prior work treats hallucination as a model failure to be fixed through training, prompting, or retrieval. We treat it as a property of how language models generate text. In medicine, the errors that matter most are the ones that are nearly correct, because they pass surface checks.
 

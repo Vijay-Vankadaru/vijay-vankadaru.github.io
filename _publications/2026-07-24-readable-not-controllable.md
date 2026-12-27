@@ -14,7 +14,7 @@ posterurl: "/files/posters/vankadaru-daih-colm26-poster.pdf"
 posterimg: "/images/posters/daih-colm26.jpg"
 ---
 
-With Asha Matthews, [Prof. Tanya Roosta](https://www.ischool.berkeley.edu/people/tanya-roosta), and Peyman Passban. I presented this at the DAIH workshop at COLM '26 in San Francisco.
+With Asha Matthews, [Dr. Tanya Roosta](https://tanyaroosta.github.io/), and Peyman Passban. I presented this at the DAIH workshop at COLM '26 in San Francisco.
 
 If a model's activations show that it is about to hallucinate, can that signal be used to stop it? We collected activations from open medical and general-purpose LLMs while they answered medical questions, and labeled each answer against ground truth. A linear probe on those activations detects hallucination with AUROC between 0.77 and 0.86, and the signal is spread across many neurons.
 

@@ -19,7 +19,7 @@ posterurl: "/files/posters/vankadaru-excv-eccv26-poster.pdf"
 posterimg: "/images/posters/excv-eccv26.jpg"
 ---
 
-With [Dr. Vasha DuTell](https://www.ischool.berkeley.edu/people/vasha-dutell) at UC Berkeley.
+With [Dr. Vasha DuTell](https://vashadutell.com/) at UC Berkeley.
 
 A vision-language model has two sources for an answer: the image, and what it expects to see. When they disagree, the model often answers from its expectation, and the answer reads just as fluently, so a user cannot tell the image was set aside. I study what the model weighs in that choice and where in the network the choice is made.
 

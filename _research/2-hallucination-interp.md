@@ -3,7 +3,7 @@ title: "Hallucination inside medical LLMs"
 excerpt: "If a model's activations show that it is about to hallucinate, can that signal be used to stop it? Linear probes detect hallucination in medical LLMs (AUROC 0.77 to 0.86), but steering the same neurons does not reliably change the output. Detecting a state and controlling it are separate problems."
 collection: research
 tags: ["Interpretability", "Medical LLMs"]
-subtitle: "UC Berkeley, with Prof. Tanya Roosta. Jan 2026 to present."
+subtitle: "UC Berkeley, with Dr. Tanya Roosta. Jan 2026 to present."
 links:
   - label: "Readable but Not Controllable (DAIH @ COLM '26)"
     url: "/publication/2026-07-24-readable-not-controllable/"
@@ -17,7 +17,7 @@ posterurl: "/files/posters/vankadaru-daih-colm26-poster.pdf"
 posterimg: "/images/posters/daih-colm26.jpg"
 ---
 
-With [Prof. Tanya Roosta](https://www.ischool.berkeley.edu/people/tanya-roosta) at UC Berkeley, Asha Matthews, and Peyman Passban.
+With [Dr. Tanya Roosta](https://tanyaroosta.github.io/) at UC Berkeley, Asha Matthews, and Peyman Passban.
 
 We started with a survey of hallucination in medical LLMs. It argued that hallucination comes from how these models generate text, and it found little interpretability work on medical models.
 

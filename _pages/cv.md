@@ -30,11 +30,11 @@ Coursework: NLP with Deep Learning, Computer Vision, Applied Machine Learning, C
 
 ## Research Experience
 
-**Graduate Researcher, UC Berkeley**. *Advisor: [Dr. Vasha DuTell](https://www.ischool.berkeley.edu/people/vasha-dutell). Apr 2026 to present.*
+**Graduate Researcher, UC Berkeley**. *Advisor: [Dr. Vasha DuTell](https://vashadutell.com/). Apr 2026 to present.*
 - Studied when a vision-language model believes an image over what it expects to see. It trusts the image only when it can clearly discern the contradicting object, and that choice can be read inside the model before it answers. First author, eXCV @ ECCV '26.
 - Extended this to eleven open models across eight architectures and to GPT, Claude and Gemini. All eleven make the choice through the same internal pathway, and it is far easier to make a model ignore an image than believe it. First author, under review at CVPR '27.
 
-**Graduate Researcher, UC Berkeley**. *Advisor: [Prof. Tanya Roosta](https://www.ischool.berkeley.edu/people/tanya-roosta). Jan 2026 to present.*
+**Graduate Researcher, UC Berkeley**. *Advisor: [Dr. Tanya Roosta](https://tanyaroosta.github.io/). Jan 2026 to present.*
 - Led a neuron-level study of hallucination in four medical LLMs. Linear probes detect it at AUROC 0.77 to 0.86, but the signal is spread across hundreds of neurons and steering it does no better than random neurons in 16 settings. First author, DAIH @ COLM '26.
 - Wrote the interpretability and system-level sections of a survey on medical LLM hallucination. Published in *Intelligence-Based Medicine*.
 

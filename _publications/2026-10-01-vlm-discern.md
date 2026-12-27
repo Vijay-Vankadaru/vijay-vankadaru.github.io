@@ -14,7 +14,7 @@ posterurl: "/files/posters/vankadaru-excv-eccv26-poster.pdf"
 posterimg: "/images/posters/excv-eccv26.jpg"
 ---
 
-With [Dr. Vasha DuTell](https://www.ischool.berkeley.edu/people/vasha-dutell).
+With [Dr. Vasha DuTell](https://vashadutell.com/).
 
 A vision-language model has two sources for an answer: the image, and what it expects from its prior. We ask what happens when the two disagree. On one model, we show that trust in the image tracks how discernible the conflicting evidence is. When the evidence is easy to discern, the model follows the image. When it is degraded, the model falls back on its prior.
 
