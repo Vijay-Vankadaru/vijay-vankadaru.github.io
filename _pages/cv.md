@@ -26,7 +26,7 @@ Coursework: NLP with Deep Learning, Computer Vision, Applied Machine Learning, C
 3. **V. Vankadaru**, V. DuTell. Believing Is Seeing: How Vision-Language Models Decide to Believe an Image. Under review at CVPR '27. [PDF](/believing-is-seeing/).
 4. E. S. Danthinne, **V. Vankadaru**, et al. Potential for Age-Based Bias in AI-Informed Neurosurgical Decision-Making: A Sociodemographic Subgroup Assessment Approach for Open-Source Glioma Molecular Subtype Classifiers. Under review. [Poster](/files/posters/danthinne-vankadaru-glioma-subgroup-poster.pdf).
 5. A. Ge, **V. Vankadaru**, X. Liu, et al. Benchmarking Somatic Mutation Representations for Cancer Typing and HRD Prediction. Under review.
-6. A. Matthews, **V. Vankadaru**, T. Roosta, P. Passban. Rethinking Medical LLM Hallucinations: A System-Level Survey. *Intelligence-Based Medicine*, accepted. [Paper](https://doi.org/10.1016/j.ibmed.2026.100537).
+6. A. Matthews, **V. Vankadaru**, T. Roosta, P. Passban. Rethinking Medical LLM Hallucinations: A System-Level Survey. *Intelligence-Based Medicine*, 2026. [Paper](https://doi.org/10.1016/j.ibmed.2026.100537).
 
 ## Research Experience
 
@@ -36,7 +36,7 @@ Coursework: NLP with Deep Learning, Computer Vision, Applied Machine Learning, C
 
 **Graduate Researcher, UC Berkeley**. *Advisor: [Prof. Tanya Roosta](https://www.ischool.berkeley.edu/people/tanya-roosta). Jan 2026 to present.*
 - Led a neuron-level study of hallucination in four medical LLMs. Linear probes detect it at AUROC 0.77 to 0.86, but the signal is spread across hundreds of neurons and steering it does no better than random neurons in 16 settings. First author, DAIH @ COLM '26.
-- Wrote the interpretability and system-level sections of a survey on medical LLM hallucination. Accepted at *Intelligence-Based Medicine*.
+- Wrote the interpretability and system-level sections of a survey on medical LLM hallucination. Published in *Intelligence-Based Medicine*.
 
 **Graduate Researcher, UC Berkeley**. *Advisor: [Dr. Cornelia Paulik](https://corneliailin.github.io). Sep 2025 to Jan 2026.*
 - Built the retrieval corpus for a pediatric medical question-answering system and contributed to its model evaluations and literature review.

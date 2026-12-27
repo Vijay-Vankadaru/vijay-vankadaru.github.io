@@ -7,7 +7,7 @@ subtitle: "UC Berkeley, with Prof. Tanya Roosta. Jan 2026 to present."
 links:
   - label: "Readable but Not Controllable (DAIH @ COLM '26)"
     url: "/publication/2026-07-24-readable-not-controllable/"
-  - label: "Survey (Intelligence-Based Medicine, accepted)"
+  - label: "Survey (Intelligence-Based Medicine)"
     url: "/publication/2026-06-01-medical-llm-hallucination-survey/"
 resources:
   - label: "arXiv"
@@ -26,4 +26,4 @@ The follow-up asks whether a hallucination signal inside the model can be used t
 **Papers**
 
 - [Readable but Not Controllable: Neuron-Level Evidence for Medical LLM Hallucination](/publication/2026-07-24-readable-not-controllable/). DAIH @ COLM '26.
-- [Rethinking Medical LLM Hallucinations: A System-Level Survey](/publication/2026-06-01-medical-llm-hallucination-survey/). Intelligence-Based Medicine, accepted.
+- [Rethinking Medical LLM Hallucinations: A System-Level Survey](/publication/2026-06-01-medical-llm-hallucination-survey/). Intelligence-Based Medicine, 2026.

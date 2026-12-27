@@ -90,7 +90,7 @@ author:
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   published:
-    title: 'Published and accepted'
+    title: 'Published'
   review:
     title: 'Under review'
   preprint:
