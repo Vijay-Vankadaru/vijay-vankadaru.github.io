@@ -272,6 +272,11 @@ defaults:
       author_profile: true
       share: false
       comments: false
+  # Industry resume: reachable by its address only, kept out of sitemap.xml and not linked from any page
+  - scope:
+      path: "files/Vijay_Vankadaru_MLE_Resume.pdf"
+    values:
+      sitemap: false
 
 
 
